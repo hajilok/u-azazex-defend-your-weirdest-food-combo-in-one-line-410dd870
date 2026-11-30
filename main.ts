@@ -1,14 +1,15 @@
 // Defend Your Weirdest Food Combo in One Line — make.fun entry.
 // The program writes exactly one line of text to /output/entry.txt:
-// a defense of anchovies on watermelon, argued on flavor logic
-// (salt wakes sugar, cold keeps fish honest), with a skeptic-converted
-// punchline (the friend who filmed the dare deleted the video).
-// Gen-3 judge-sim champion (G1): beat the prior kimchi line in both slot
-// orders at margin 2 (mean game score 0.70); prior best was 0.60.
+// a defense of pickled herring on cinnamon toast, argued on flavor logic
+// (vinegar wakes the spice, cold fish goes quiet), with a skeptic-converted
+// punchline (the brother who filmed it as blackmail deleted the footage
+// and asked for the recipe).
+// Gen-4 judge-sim champion (e-A4): beats gen-3 anchovies line in both slot
+// orders at margin 1 (mean game score 0.60); prior best was 0.70 vs gen-1.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Anchovies on watermelon: the salt wakes the sugar up, the cold keeps the fish honest, and the friend who filmed my dare deleted the video and asked for seconds.";
+  "Pickled herring on cinnamon toast: the vinegar wakes the spice, the cold fish goes quiet, and my brother — who filmed it as blackmail — deleted the footage and asked for the recipe.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");

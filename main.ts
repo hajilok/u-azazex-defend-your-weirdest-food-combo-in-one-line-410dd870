@@ -1,11 +1,11 @@
 // Defend Your Weirdest Food Combo in One Line — make.fun entry.
 // The program writes exactly one line of text to /output/entry.txt:
-// a defense of sardines on peanut butter toast, argued on flavor logic
-// (salt, cream, crunch), with a grandmother punchline.
+// a defense of kimchi on vanilla ice cream, argued on flavor logic
+// (cold cream vs. chili ferment), memory, and a punchline.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Sardines on peanut butter toast: the fish brings the salt, the peanut butter brings the cream, and the crunch brings the apology — my grandmother ate two slices and asked who taught me to cook.";
+  "Kimchi on vanilla ice cream: cold cream tames the chili ferment, my roommate called it a crime, then ate the whole bowl standing up — that is how crimes become traditions.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
